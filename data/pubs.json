@@ -659,7 +659,7 @@
       "Isi, Maximiliano",
       "Zimmerman, Aaron"
     ],
-    "citations": 60,
+    "citations": 61,
     "doctype": "article",
     "doi": "10.1103/PhysRevD.110.064028",
     "page": 64028,
@@ -916,7 +916,7 @@
       "Foreman-Mackey, Daniel",
       "Hattori, Soichiro"
     ],
-    "citations": 48,
+    "citations": 49,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad28b9",
     "page": 159,
@@ -2658,7 +2658,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6631,
+    "citations": 6664,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -3531,7 +3531,7 @@
       "Vanderspek, R.",
       "Zapatero Osorio, M. R."
     ],
-    "citations": 150,
+    "citations": 152,
     "doctype": "article",
     "doi": "10.1093/mnras/stab2143",
     "page": 2154,
@@ -4057,7 +4057,7 @@
       "Price-Whelan, Adrian",
       "Savel, Arjun"
     ],
-    "citations": 253,
+    "citations": 254,
     "doctype": "article",
     "doi": "10.21105/joss.03285",
     "page": 3285,
@@ -4594,7 +4594,7 @@
       "Triaud, Amaury H. M. J.",
       "Van Grootel, Valerie"
     ],
-    "citations": 381,
+    "citations": 382,
     "doctype": "article",
     "doi": "10.3847/PSJ/abd022",
     "page": 1,
@@ -5079,7 +5079,7 @@
       "Zhang, Hui",
       "Zilberman, Perri"
     ],
-    "citations": 248,
+    "citations": 249,
     "doctype": "article",
     "doi": "10.1038/s41586-020-2400-z",
     "page": 497,
@@ -5255,7 +5255,7 @@
       "Luger, Rodrigo",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 173,
+    "citations": 175,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ab4fee",
     "page": 123,
@@ -5525,7 +5525,7 @@
       "Pashchenko, Ilya",
       "Pla, Oriol"
     ],
-    "citations": 310,
+    "citations": 311,
     "doctype": "article",
     "doi": "10.21105/joss.01864",
     "page": 1864,
@@ -5547,7 +5547,7 @@
       "Mamajek, Eric E.",
       "Hillenbrand, Lynne A."
     ],
-    "citations": 171,
+    "citations": 172,
     "doctype": "article",
     "doi": "10.3847/2041-8213/ab4c99",
     "page": null,
@@ -5774,7 +5774,7 @@
       "Scolnic, Daniel",
       "Cardoso, Jos{\\'e} Vin{\\'\\i}cius de Miranda"
     ],
-    "citations": 266,
+    "citations": 267,
     "doctype": "article",
     "doi": "10.1088/1538-3873/ab291c",
     "page": 94502,
@@ -6339,7 +6339,7 @@
       "Lustig-Yaeger, Jacob",
       "Deitrick, Russell"
     ],
-    "citations": 335,
+    "citations": 338,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aae8e5",
     "page": 64,
@@ -6706,7 +6706,7 @@
       "Teague, Richard",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 34,
+    "citations": 63,
     "doctype": "software",
     "doi": "10.5281/zenodo.1419754",
     "page": null,
@@ -6726,7 +6726,7 @@
       "Agol, Eric",
       "Saunders, Nicholas"
     ],
-    "citations": 168,
+    "citations": 169,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aad230",
     "page": 99,
@@ -6743,7 +6743,7 @@
       "Teague, Richard",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 157,
+    "citations": 158,
     "doctype": "article",
     "doi": "10.3847/2515-5172/aae265",
     "page": 173,
@@ -6900,7 +6900,7 @@
       "Hogg, David W.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 313,
+    "citations": 314,
     "doctype": "article",
     "doi": "10.3847/1538-4365/aab76e",
     "page": 11,
@@ -6920,7 +6920,7 @@
       "Foreman-Mackey, Daniel",
       "Rajpaul, Vinesh"
     ],
-    "citations": 231,
+    "citations": 232,
     "doctype": "article",
     "doi": "10.1093/mnras/stx2109",
     "page": 2094,
@@ -6987,7 +6987,7 @@
       "Ambikasaran, Sivaram",
       "Angus, Ruth"
     ],
-    "citations": 1008,
+    "citations": 1009,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aa9332",
     "page": 220,
@@ -7410,7 +7410,7 @@
       "Foreman-Mackey, Daniel",
       "Rix, Hans-Walter"
     ],
-    "citations": 156,
+    "citations": 157,
     "doctype": "article",
     "doi": "10.3847/1538-4357/aa5e50",
     "page": 20,
@@ -7690,7 +7690,7 @@
       "Foreman-Mackey, Daniel",
       "Deming, Drake"
     ],
-    "citations": 270,
+    "citations": 271,
     "doctype": "article",
     "doi": "10.3847/0004-6256/152/4/100",
     "page": 100,
@@ -7797,7 +7797,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2311,
+    "citations": 2317,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7868,7 +7868,7 @@
       "Wittenmyer, Robert A.",
       "Wright, Jason T."
     ],
-    "citations": 335,
+    "citations": 337,
     "doctype": "article",
     "doi": "10.1088/1538-3873/128/964/066001",
     "page": 66001,
@@ -8487,7 +8487,7 @@
       "Hogg, David W.",
       "Morton, Timothy D."
     ],
-    "citations": 284,
+    "citations": 285,
     "doctype": "article",
     "doi": "10.1088/0004-637X/795/1/64",
     "page": 64,
@@ -8553,7 +8553,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 89,
+    "citations": 91,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
@@ -8731,7 +8731,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14126,
+    "citations": 14170,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
@@ -8755,7 +8755,7 @@
       "Sanders, Jeremy",
       "Zuntz, Joe"
     ],
-    "citations": 235,
+    "citations": 237,
     "doctype": "software",
     "doi": null,
     "page": null,
