@@ -10,8 +10,8 @@
               "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
               "url": "https://github.com/jax-ml/jax",
               "homepageUrl": "https://docs.jax.dev",
-              "forkCount": 3960,
-              "stargazerCount": 36693
+              "forkCount": 3963,
+              "stargazerCount": 36699
             }
           },
           {
@@ -31,7 +31,7 @@
               "url": "https://github.com/dfm/emcee",
               "homepageUrl": "https://emcee.readthedocs.io",
               "forkCount": 448,
-              "stargazerCount": 1607
+              "stargazerCount": 1609
             }
           },
           {
@@ -41,7 +41,7 @@
               "url": "https://github.com/dfm/corner.py",
               "homepageUrl": "http://corner.readthedocs.io",
               "forkCount": 239,
-              "stargazerCount": 581
+              "stargazerCount": 582
             }
           },
           {
