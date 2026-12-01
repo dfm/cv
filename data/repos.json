@@ -10,8 +10,8 @@
               "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
               "url": "https://github.com/jax-ml/jax",
               "homepageUrl": "https://docs.jax.dev",
-              "forkCount": 3963,
-              "stargazerCount": 36699
+              "forkCount": 3970,
+              "stargazerCount": 36709
             }
           },
           {
@@ -30,8 +30,8 @@
               "description": "The Python ensemble sampling toolkit for affine-invariant MCMC",
               "url": "https://github.com/dfm/emcee",
               "homepageUrl": "https://emcee.readthedocs.io",
-              "forkCount": 448,
-              "stargazerCount": 1609
+              "forkCount": 450,
+              "stargazerCount": 1608
             }
           },
           {
@@ -60,7 +60,7 @@
               "description": "Render probabilistic graphical models using matplotlib",
               "url": "https://github.com/daft-dev/daft",
               "homepageUrl": "https://docs.daft-pgm.org",
-              "forkCount": 123,
+              "forkCount": 124,
               "stargazerCount": 687
             }
           }
