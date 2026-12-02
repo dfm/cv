@@ -804,7 +804,7 @@
       "Maguire, Cathal",
       "Ramkumar, Swaetha"
     ],
-    "citations": 12,
+    "citations": 11,
     "doctype": "article",
     "doi": "10.1051/0004-6361/202347613",
     "page": null,
@@ -916,7 +916,7 @@
       "Foreman-Mackey, Daniel",
       "Hattori, Soichiro"
     ],
-    "citations": 50,
+    "citations": 49,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad28b9",
     "page": 159,
@@ -1963,7 +1963,7 @@
       "Wheatley, Peter J.",
       "Zhang, Xi"
     ],
-    "citations": 314,
+    "citations": 313,
     "doctype": "article",
     "doi": "10.1038/s41586-022-05591-3",
     "page": 664,
@@ -2658,7 +2658,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6705,
+    "citations": 6677,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -3531,7 +3531,7 @@
       "Vanderspek, R.",
       "Zapatero Osorio, M. R."
     ],
-    "citations": 151,
+    "citations": 152,
     "doctype": "article",
     "doi": "10.1093/mnras/stab2143",
     "page": 2154,
@@ -3712,7 +3712,7 @@
       "Hedges, Christina",
       "Hogg, David W."
     ],
-    "citations": 68,
+    "citations": 67,
     "doctype": "article",
     "doi": "10.3847/1538-3881/abfdb8",
     "page": 123,
@@ -4156,7 +4156,7 @@
       "Ag{\\\"u}eros, Marcel A.",
       "Kipping, David"
     ],
-    "citations": 59,
+    "citations": 58,
     "doctype": "article",
     "doi": "10.3847/1538-4357/abf63e",
     "page": 70,
@@ -5525,7 +5525,7 @@
       "Pashchenko, Ilya",
       "Pla, Oriol"
     ],
-    "citations": 312,
+    "citations": 311,
     "doctype": "article",
     "doi": "10.21105/joss.01864",
     "page": 1864,
@@ -5610,7 +5610,7 @@
       "Montet, Benjamin T.",
       "Luger, Rodrigo"
     ],
-    "citations": 61,
+    "citations": 60,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ab40a7",
     "page": 164,
@@ -6339,7 +6339,7 @@
       "Lustig-Yaeger, Jacob",
       "Deitrick, Russell"
     ],
-    "citations": 339,
+    "citations": 338,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aae8e5",
     "page": 64,
@@ -6584,7 +6584,7 @@
       "Fischer, Debra A.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 59,
+    "citations": 58,
     "doctype": "article",
     "doi": "10.3847/2041-8213/aae710",
     "page": null,
@@ -6726,7 +6726,7 @@
       "Agol, Eric",
       "Saunders, Nicholas"
     ],
-    "citations": 170,
+    "citations": 169,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aad230",
     "page": 99,
@@ -6883,7 +6883,7 @@
       "Birnstiel, Tilman",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 319,
+    "citations": 318,
     "doctype": "article",
     "doi": "10.3847/2041-8213/aac6d7",
     "page": null,
@@ -6900,7 +6900,7 @@
       "Hogg, David W.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 316,
+    "citations": 314,
     "doctype": "article",
     "doi": "10.3847/1538-4365/aab76e",
     "page": 11,
@@ -6936,7 +6936,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 270,
+    "citations": 269,
     "doctype": "article",
     "doi": "10.3847/2515-5172/aaaf6c",
     "page": 31,
@@ -6987,7 +6987,7 @@
       "Ambikasaran, Sivaram",
       "Angus, Ruth"
     ],
-    "citations": 1011,
+    "citations": 1010,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aa9332",
     "page": 220,
@@ -7690,7 +7690,7 @@
       "Foreman-Mackey, Daniel",
       "Deming, Drake"
     ],
-    "citations": 272,
+    "citations": 271,
     "doctype": "article",
     "doi": "10.3847/0004-6256/152/4/100",
     "page": 100,
@@ -7797,7 +7797,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2319,
+    "citations": 2317,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7933,6 +7933,22 @@
   {
     "arxiv": null,
     "authors": [
+      "Foreman-Mackey, Dan"
+    ],
+    "citations": 0,
+    "doctype": "inproceedings",
+    "doi": "10.5281/zenodo.49590",
+    "page": 16,
+    "pub": "Python in Astronomy 2016",
+    "pubdate": "2016-03-00",
+    "title": "Tools for probabilistic data analysis in Python",
+    "url": "https://ui.adsabs.harvard.edu/abs/2016pyas.confE..16F",
+    "volume": null,
+    "year": "2016"
+  },
+  {
+    "arxiv": null,
+    "authors": [
       "Robitaille, Thomas",
       "Cruz, Kelle",
       "Greenfield, Perry",
@@ -7996,22 +8012,6 @@
     "pubdate": "2016-03-00",
     "title": "Python in Astronomy 2016 Unproceedings",
     "url": "https://ui.adsabs.harvard.edu/abs/2016pyas.confE..35R",
-    "volume": null,
-    "year": "2016"
-  },
-  {
-    "arxiv": null,
-    "authors": [
-      "Foreman-Mackey, Dan"
-    ],
-    "citations": 0,
-    "doctype": "inproceedings",
-    "doi": "10.5281/zenodo.49590",
-    "page": 16,
-    "pub": "Python in Astronomy 2016",
-    "pubdate": "2016-03-00",
-    "title": "Tools for probabilistic data analysis in Python",
-    "url": "https://ui.adsabs.harvard.edu/abs/2016pyas.confE..16F",
     "volume": null,
     "year": "2016"
   },
@@ -8233,7 +8233,7 @@
       "Hogg, David W.",
       "O'Neil, Michael"
     ],
-    "citations": 637,
+    "citations": 636,
     "doctype": "article",
     "doi": "10.1109/TPAMI.2015.2448083",
     "page": 252,
@@ -8252,7 +8252,7 @@
       "Foreman-Mackey, Daniel",
       "McQuillan, Amy"
     ],
-    "citations": 202,
+    "citations": 201,
     "doctype": "article",
     "doi": "10.1093/mnras/stv423",
     "page": 1787,
@@ -8553,7 +8553,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 91,
+    "citations": 90,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
@@ -8731,7 +8731,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14202,
+    "citations": 14181,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
@@ -8755,7 +8755,7 @@
       "Sanders, Jeremy",
       "Zuntz, Joe"
     ],
-    "citations": 238,
+    "citations": 237,
     "doctype": "software",
     "doi": null,
     "page": null,
