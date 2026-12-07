@@ -10,7 +10,6 @@ Licensed under [Creative Commons Attribution](http://creativecommons.org/license
 
  <span class="sans-serif">dfm@dfm.io,
 https://dfm.io</span>\
-Member of Technical Staff, Anthropic, New York, NY\
 
 ## Education
 
@@ -28,8 +27,6 @@ BSc 2008, Department of Physics, McGill University, Canada.
 ## Positions
 
 <div class="list">
-
-Member of Technical Staff, Anthropic, 2025–present.
 
 Research Engineer, Google DeepMind, 2024–2025.
 
