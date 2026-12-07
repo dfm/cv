@@ -9,7 +9,7 @@ Licensed under [Creative Commons Attribution](http://creativecommons.org/license
 ## Daniel Foreman-Mackey
 
  <span class="sans-serif">dfm@dfm.io,
-https://dfm.io</span>\
+https://dfm.io</span>
 
 ## Education
 
