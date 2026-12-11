@@ -10,8 +10,8 @@
               "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
               "url": "https://github.com/jax-ml/jax",
               "homepageUrl": "https://docs.jax.dev",
-              "forkCount": 3988,
-              "stargazerCount": 36741
+              "forkCount": 3991,
+              "stargazerCount": 36760
             }
           },
           {
@@ -30,8 +30,8 @@
               "description": "The Python ensemble sampling toolkit for affine-invariant MCMC",
               "url": "https://github.com/dfm/emcee",
               "homepageUrl": "https://emcee.readthedocs.io",
-              "forkCount": 450,
-              "stargazerCount": 1610
+              "forkCount": 452,
+              "stargazerCount": 1609
             }
           },
           {
@@ -40,8 +40,8 @@
               "description": "Make some beautiful corner plots",
               "url": "https://github.com/dfm/corner.py",
               "homepageUrl": "http://corner.readthedocs.io",
-              "forkCount": 239,
-              "stargazerCount": 582
+              "forkCount": 240,
+              "stargazerCount": 581
             }
           },
           {

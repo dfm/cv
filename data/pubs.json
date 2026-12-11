@@ -279,7 +279,7 @@
       "Hattori, Soichiro",
       "Marley, Mark S."
     ],
-    "citations": 37,
+    "citations": 36,
     "doctype": "article",
     "doi": "10.1038/s41550-025-02513-x",
     "page": 845,
@@ -700,7 +700,7 @@
       "Maguire, Cathal",
       "Ramkumar, Swaetha"
     ],
-    "citations": 12,
+    "citations": 11,
     "doctype": "article",
     "doi": "10.1051/0004-6361/202347613",
     "page": null,
@@ -778,6 +778,23 @@
     "title": "In This Day and Age: An Empirical Gyrochronology Relation for Partially and Fully Convective Single Field Stars",
     "url": "https://ui.adsabs.harvard.edu/abs/2024AJ....167..159L",
     "volume": "167",
+    "year": "2024"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Dong, Jiayin",
+      "Foreman-Mackey, Daniel"
+    ],
+    "citations": 0,
+    "doctype": "abstract",
+    "doi": null,
+    "page": null,
+    "pub": "AASTCS10, Extreme Solar Systems V",
+    "pubdate": "2024-04-00",
+    "title": "Deciphering Origins of Close-in Gas Giants through Stellar Obliquity Distribution",
+    "url": "https://ui.adsabs.harvard.edu/abs/2024ESS.....540103D",
+    "volume": "56",
     "year": "2024"
   },
   {
@@ -1263,7 +1280,7 @@
       "Aigrain, Suzanne",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 192,
+    "citations": 194,
     "doctype": "article",
     "doi": "10.1146/annurev-astro-052920-103508",
     "page": 329,
@@ -1727,7 +1744,7 @@
       "Wheatley, Peter J.",
       "Zhang, Xi"
     ],
-    "citations": 315,
+    "citations": 314,
     "doctype": "article",
     "doi": "10.1038/s41586-022-05591-3",
     "page": 664,
@@ -2422,7 +2439,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6737,
+    "citations": 6710,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -2595,7 +2612,7 @@
       "Curtis, Jason L.",
       "Sch{\\\"o}lkopf, Bernhard"
     ],
-    "citations": 72,
+    "citations": 70,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ac625a",
     "page": 284,
@@ -2635,7 +2652,7 @@
       "Calkins, Michael L.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 42,
+    "citations": 41,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ac6271",
     "page": 247,
@@ -2673,7 +2690,7 @@
       "Gerner, Lyn E.",
       "Burch, Timothy M."
     ],
-    "citations": 33,
+    "citations": 32,
     "doctype": "article",
     "doi": "10.3847/2515-5172/ac74c4",
     "page": 111,
@@ -2702,6 +2719,25 @@
     "title": "A Bayesian Population Model for the Observed Dust Attenuation in Galaxies",
     "url": "https://ui.adsabs.harvard.edu/abs/2022ApJ...932...54N",
     "volume": "932",
+    "year": "2022"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Chance, Quadry",
+      "Foreman-Mackey, Daniel",
+      "Casey, Andy",
+      "Ballard, Sarah"
+    ],
+    "citations": 0,
+    "doctype": "abstract",
+    "doi": null,
+    "page": null,
+    "pub": "Bulletin of the American Astronomical Society",
+    "pubdate": "2022-06-00",
+    "title": "Toward a binary probability for every known exoplanet host star: a statistical framework with Gaia",
+    "url": "https://ui.adsabs.harvard.edu/abs/2022BAAS...54e.245C",
+    "volume": "54",
     "year": "2022"
   },
   {
@@ -3020,7 +3056,7 @@
       "Livingston, John H.",
       "Mann, Andrew W."
     ],
-    "citations": 30,
+    "citations": 29,
     "doctype": "article",
     "doi": "10.3847/2041-8213/ac4745",
     "page": null,
@@ -3777,7 +3813,7 @@
       "Price-Whelan, Adrian",
       "Savel, Arjun"
     ],
-    "citations": 256,
+    "citations": 255,
     "doctype": "article",
     "doi": "10.21105/joss.03285",
     "page": 3285,
@@ -4269,7 +4305,7 @@
       "Triaud, Amaury H. M. J.",
       "Van Grootel, Valerie"
     ],
-    "citations": 387,
+    "citations": 385,
     "doctype": "article",
     "doi": "10.3847/PSJ/abd022",
     "page": 1,
@@ -5156,7 +5192,7 @@
       "Mamajek, Eric E.",
       "Hillenbrand, Lynne A."
     ],
-    "citations": 176,
+    "citations": 174,
     "doctype": "article",
     "doi": "10.3847/2041-8213/ab4c99",
     "page": null,
@@ -6447,7 +6483,7 @@
       "Birnstiel, Tilman",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 321,
+    "citations": 320,
     "doctype": "article",
     "doi": "10.3847/2041-8213/aac6d7",
     "page": null,
@@ -6464,7 +6500,7 @@
       "Hogg, David W.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 318,
+    "citations": 315,
     "doctype": "article",
     "doi": "10.3847/1538-4365/aab76e",
     "page": 11,
@@ -6937,7 +6973,7 @@
       "Heng, Kevin",
       "Queloz, Didier"
     ],
-    "citations": 349,
+    "citations": 348,
     "doctype": "article",
     "doi": "10.1038/s41550-017-0129",
     "page": 129,
@@ -7057,7 +7093,7 @@
       "Nidever, David L.",
       "Shetrone, Matthew"
     ],
-    "citations": 86,
+    "citations": 85,
     "doctype": "article",
     "doi": "10.3847/1538-4357/833/2/262",
     "page": 262,
@@ -7274,7 +7310,7 @@
       "Foreman-Mackey, Daniel",
       "Sch{\\\"o}lkopf, Bernhard"
     ],
-    "citations": 40,
+    "citations": 39,
     "doctype": "article",
     "doi": "10.1088/1538-3873/128/967/094503",
     "page": 94503,
@@ -7344,7 +7380,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2330,
+    "citations": 2328,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7415,7 +7451,7 @@
       "Wittenmyer, Robert A.",
       "Wright, Jason T."
     ],
-    "citations": 339,
+    "citations": 338,
     "doctype": "article",
     "doi": "10.1088/1538-3873/128/964/066001",
     "page": 66001,
@@ -7432,7 +7468,7 @@
       "Brewer, Brendon J.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 26,
+    "citations": 25,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.1606.03757",
     "page": null,
@@ -7660,7 +7696,7 @@
       "Bieryla, Allyson",
       "Mann, Andrew W."
     ],
-    "citations": 184,
+    "citations": 183,
     "doctype": "article",
     "doi": "10.1088/0004-637X/809/1/25",
     "page": 25,
@@ -8034,7 +8070,7 @@
       "Hogg, David W.",
       "Morton, Timothy D."
     ],
-    "citations": 287,
+    "citations": 286,
     "doctype": "article",
     "doi": "10.1088/0004-637X/795/1/64",
     "page": 64,
@@ -8100,7 +8136,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 91,
+    "citations": 90,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
@@ -8278,7 +8314,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14234,
+    "citations": 14220,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
@@ -8302,7 +8338,7 @@
       "Sanders, Jeremy",
       "Zuntz, Joe"
     ],
-    "citations": 239,
+    "citations": 238,
     "doctype": "software",
     "doi": null,
     "page": null,
