@@ -42,19 +42,19 @@ Sagan Postdoctoral Fellow, University of Washington, 2015–2017.
 
 <div class="list">
 
-[**jax**](https://github.com/jax-ml/jax) — 36760 stars / 3991 forks\
+[**jax**](https://github.com/jax-ml/jax) — 36762 stars / 3991 forks\
 Composable transformations of Python+NumPy programs: differentiate,
 vectorize, JIT to GPU/TPU, and more [\[docs\]](https://docs.jax.dev)
 
-[**tinygp**](https://github.com/dfm/tinygp) — 350 stars / 38 forks\
+[**tinygp**](https://github.com/dfm/tinygp) — 350 stars / 37 forks\
 The tiniest of Gaussian Process libraries
 [\[docs\]](https://tinygp.readthedocs.io)
 
-[**emcee**](https://github.com/dfm/emcee) — 1609 stars / 452 forks\
+[**emcee**](https://github.com/dfm/emcee) — 1609 stars / 453 forks\
 The Python ensemble sampling toolkit for affine-invariant MCMC
 [\[docs\]](https://emcee.readthedocs.io)
 
-[**corner.py**](https://github.com/dfm/corner.py) — 581 stars / 240
+[**corner.py**](https://github.com/dfm/corner.py) — 581 stars / 241
 forks\
 Make some beautiful corner plots
 [\[docs\]](http://corner.readthedocs.io)
@@ -73,7 +73,7 @@ Render probabilistic graphical models using matplotlib
 ## Publications
 
 refereed: 112 / first author: 9 / citations: 35,840 / h-index: 59
-(2026-12-11)
+(2026-12-12)
 
 ### Refereed publications
 

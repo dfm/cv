@@ -11,7 +11,7 @@
               "url": "https://github.com/jax-ml/jax",
               "homepageUrl": "https://docs.jax.dev",
               "forkCount": 3991,
-              "stargazerCount": 36760
+              "stargazerCount": 36762
             }
           },
           {
@@ -20,7 +20,7 @@
               "description": "The tiniest of Gaussian Process libraries",
               "url": "https://github.com/dfm/tinygp",
               "homepageUrl": "https://tinygp.readthedocs.io",
-              "forkCount": 38,
+              "forkCount": 37,
               "stargazerCount": 350
             }
           },
@@ -30,7 +30,7 @@
               "description": "The Python ensemble sampling toolkit for affine-invariant MCMC",
               "url": "https://github.com/dfm/emcee",
               "homepageUrl": "https://emcee.readthedocs.io",
-              "forkCount": 452,
+              "forkCount": 453,
               "stargazerCount": 1609
             }
           },
@@ -40,7 +40,7 @@
               "description": "Make some beautiful corner plots",
               "url": "https://github.com/dfm/corner.py",
               "homepageUrl": "http://corner.readthedocs.io",
-              "forkCount": 240,
+              "forkCount": 241,
               "stargazerCount": 581
             }
           },

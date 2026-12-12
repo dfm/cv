@@ -4158,30 +4158,6 @@
     "year": "2021"
   },
   {
-    "arxiv": null,
-    "authors": [
-      "Johnson, Ben",
-      "Foreman-Mackey, Dan",
-      "Sick, Jonathan",
-      "Leja, Joel",
-      "Byler, Nell",
-      "Walmsley, Mike",
-      "Tollerud, Erik",
-      "Leung, Henry",
-      "Scott, Spencer"
-    ],
-    "citations": 16,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.4577191",
-    "page": null,
-    "pub": "Zenodo",
-    "pubdate": "2021-03-03",
-    "title": "dfm/python-fsps: python-fsps v0.4.0",
-    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...4577191J",
-    "volume": null,
-    "year": "2021"
-  },
-  {
     "arxiv": "2009.11831",
     "authors": [
       "Tamayo, Daniel",
@@ -7259,6 +7235,23 @@
     "pubdate": "2016-10-06",
     "title": "dfm/transit: Version 0.3.0",
     "url": "https://ui.adsabs.harvard.edu/abs/2016zndo....159478F",
+    "volume": null,
+    "year": "2016"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Morton, Timothy",
+      "Foreman-Mackey, Dan"
+    ],
+    "citations": 2,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.159487",
+    "page": null,
+    "pub": "Zenodo",
+    "pubdate": "2016-10-06",
+    "title": "timothydmorton/exosyspop: Initial release",
+    "url": "https://ui.adsabs.harvard.edu/abs/2016zndo....159487M",
     "volume": null,
     "year": "2016"
   },
