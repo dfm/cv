@@ -700,7 +700,7 @@
       "Maguire, Cathal",
       "Ramkumar, Swaetha"
     ],
-    "citations": 11,
+    "citations": 12,
     "doctype": "article",
     "doi": "10.1051/0004-6361/202347613",
     "page": null,
@@ -769,7 +769,7 @@
       "Foreman-Mackey, Daniel",
       "Hattori, Soichiro"
     ],
-    "citations": 49,
+    "citations": 50,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad28b9",
     "page": 159,
@@ -1280,7 +1280,7 @@
       "Aigrain, Suzanne",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 194,
+    "citations": 193,
     "doctype": "article",
     "doi": "10.1146/annurev-astro-052920-103508",
     "page": 329,
@@ -1744,7 +1744,7 @@
       "Wheatley, Peter J.",
       "Zhang, Xi"
     ],
-    "citations": 314,
+    "citations": 315,
     "doctype": "article",
     "doi": "10.1038/s41586-022-05591-3",
     "page": 664,
@@ -2439,7 +2439,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6710,
+    "citations": 6739,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -2612,7 +2612,7 @@
       "Curtis, Jason L.",
       "Sch{\\\"o}lkopf, Bernhard"
     ],
-    "citations": 70,
+    "citations": 71,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ac625a",
     "page": 284,
@@ -3493,7 +3493,7 @@
       "Hedges, Christina",
       "Hogg, David W."
     ],
-    "citations": 67,
+    "citations": 68,
     "doctype": "article",
     "doi": "10.3847/1538-3881/abfdb8",
     "page": 123,
@@ -4281,7 +4281,7 @@
       "Triaud, Amaury H. M. J.",
       "Van Grootel, Valerie"
     ],
-    "citations": 385,
+    "citations": 387,
     "doctype": "article",
     "doi": "10.3847/PSJ/abd022",
     "page": 1,
@@ -4438,7 +4438,7 @@
       "Anderson, Lauren",
       "Faherty, Jacqueline K."
     ],
-    "citations": 54,
+    "citations": 55,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ab91b2",
     "page": 90,
@@ -5986,7 +5986,7 @@
       "Snellen, Ignas",
       "Winn, Joshua N."
     ],
-    "citations": 261,
+    "citations": 260,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aaf22f",
     "page": 61,
@@ -6319,7 +6319,7 @@
       "Teague, Richard",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 158,
+    "citations": 160,
     "doctype": "article",
     "doi": "10.3847/2515-5172/aae265",
     "page": 173,
@@ -6476,7 +6476,7 @@
       "Hogg, David W.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 315,
+    "citations": 317,
     "doctype": "article",
     "doi": "10.3847/1538-4365/aab76e",
     "page": 11,
@@ -6563,7 +6563,7 @@
       "Ambikasaran, Sivaram",
       "Angus, Ruth"
     ],
-    "citations": 1015,
+    "citations": 1016,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aa9332",
     "page": 220,
@@ -6711,7 +6711,7 @@
       "Price-Whelan, Adrian M.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 52,
+    "citations": 54,
     "doctype": "article",
     "doi": "10.21105/joss.00357",
     "page": 357,
@@ -6949,7 +6949,7 @@
       "Heng, Kevin",
       "Queloz, Didier"
     ],
-    "citations": 348,
+    "citations": 349,
     "doctype": "article",
     "doi": "10.1038/s41550-017-0129",
     "page": 129,
@@ -7373,7 +7373,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2328,
+    "citations": 2331,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7461,7 +7461,7 @@
       "Brewer, Brendon J.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 25,
+    "citations": 26,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.1606.03757",
     "page": null,
@@ -7828,7 +7828,7 @@
       "Foreman-Mackey, Daniel",
       "McQuillan, Amy"
     ],
-    "citations": 203,
+    "citations": 204,
     "doctype": "article",
     "doi": "10.1093/mnras/stv423",
     "page": 1787,
@@ -8081,7 +8081,7 @@
       "Sick, Jonathan",
       "Johnson, Ben"
     ],
-    "citations": 177,
+    "citations": 299,
     "doctype": "software",
     "doi": "10.5281/zenodo.12157",
     "page": null,
@@ -8129,7 +8129,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 90,
+    "citations": 91,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
@@ -8307,7 +8307,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14220,
+    "citations": 14234,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
