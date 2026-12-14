@@ -42,7 +42,7 @@ Sagan Postdoctoral Fellow, University of Washington, 2015–2017.
 
 <div class="list">
 
-[**jax**](https://github.com/jax-ml/jax) — 36771 stars / 3997 forks\
+[**jax**](https://github.com/jax-ml/jax) — 36779 stars / 4000 forks\
 Composable transformations of Python+NumPy programs: differentiate,
 vectorize, JIT to GPU/TPU, and more [\[docs\]](https://docs.jax.dev)
 
@@ -73,7 +73,7 @@ Render probabilistic graphical models using matplotlib
 ## Publications
 
 refereed: 112 / first author: 9 / citations: 35,899 / h-index: 59
-(2026-12-13)
+(2026-12-14)
 
 ### Refereed publications
 
