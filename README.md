@@ -42,11 +42,11 @@ Sagan Postdoctoral Fellow, University of Washington, 2015–2017.
 
 <div class="list">
 
-[**jax**](https://github.com/jax-ml/jax) — 36779 stars / 4000 forks\
+[**jax**](https://github.com/jax-ml/jax) — 36785 stars / 4004 forks\
 Composable transformations of Python+NumPy programs: differentiate,
 vectorize, JIT to GPU/TPU, and more [\[docs\]](https://docs.jax.dev)
 
-[**tinygp**](https://github.com/dfm/tinygp) — 350 stars / 37 forks\
+[**tinygp**](https://github.com/dfm/tinygp) — 351 stars / 37 forks\
 The tiniest of Gaussian Process libraries
 [\[docs\]](https://tinygp.readthedocs.io)
 
@@ -73,7 +73,7 @@ Render probabilistic graphical models using matplotlib
 ## Publications
 
 refereed: 112 / first author: 9 / citations: 35,899 / h-index: 59
-(2026-12-14)
+(2026-12-15)
 
 ### Refereed publications
 
