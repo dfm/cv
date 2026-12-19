@@ -733,49 +733,6 @@
   {
     "arxiv": null,
     "authors": [
-      "Foreman-Mackey, Dan",
-      "Meierjurgen Farr, Will",
-      "Archibald, Anne",
-      "Tollerud, Erik",
-      "Hogg, David W.",
-      "Nelson, Andrew",
-      "Kern, Nicholas",
-      "Sanders, Jeremy",
-      "Williams, Peter",
-      "Lang, Dustin",
-      "Sinha, Manodeep",
-      "B{\\'e}ky, Bence",
-      "joezuntz",
-      "Price-Whelan, Adrian",
-      "Dill, Eric",
-      "de Val-Borro, Miguel",
-      "Vousden, Will",
-      "Ilya",
-      "Abril-Pla, Oriol",
-      "Tazzari, Marco",
-      "Bouvard, T{\\'e}o",
-      "Erhardt, Tobias",
-      "Walker, Simon",
-      "Watkins, Laura",
-      "Martin, Carlos",
-      "Bradshaw, Christopher",
-      "Mohammed",
-      "Hoffimann, J{\\'u}lio"
-    ],
-    "citations": 17,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.10996751",
-    "page": null,
-    "pub": "Zenodo",
-    "pubdate": "2024-04-19",
-    "title": "dfm/emcee: v3.1.6",
-    "url": "https://ui.adsabs.harvard.edu/abs/2024zndo..10996751F",
-    "volume": null,
-    "year": "2024"
-  },
-  {
-    "arxiv": null,
-    "authors": [
       "Foreman-Mackey, Daniel",
       "Luger, Rodrigo",
       "Agol, Eric",
@@ -2482,7 +2439,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6733,
+    "citations": 6736,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -4197,6 +4154,30 @@
     "pubdate": "2021-03-09",
     "title": "dfm/corner.py: corner.py v.2.2.1",
     "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...4592454F",
+    "volume": null,
+    "year": "2021"
+  },
+  {
+    "arxiv": null,
+    "authors": [
+      "Johnson, Ben",
+      "Foreman-Mackey, Dan",
+      "Sick, Jonathan",
+      "Leja, Joel",
+      "Byler, Nell",
+      "Walmsley, Mike",
+      "Tollerud, Erik",
+      "Leung, Henry",
+      "Scott, Spencer"
+    ],
+    "citations": 16,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.4577191",
+    "page": null,
+    "pub": "Zenodo",
+    "pubdate": "2021-03-03",
+    "title": "dfm/python-fsps: python-fsps v0.4.0",
+    "url": "https://ui.adsabs.harvard.edu/abs/2021zndo...4577191J",
     "volume": null,
     "year": "2021"
   },
@@ -8136,25 +8117,6 @@
     "year": "2014"
   },
   {
-    "arxiv": null,
-    "authors": [
-      "Foreman-Mackey, Dan",
-      "Hoyer, Stephan",
-      "Bernhard, Jonah",
-      "Angus, Ruth"
-    ],
-    "citations": 21,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.11989",
-    "page": null,
-    "pub": "Zenodo",
-    "pubdate": "2014-10-07",
-    "title": "george: George (v0.2.0)",
-    "url": "https://ui.adsabs.harvard.edu/abs/2014zndo.....11989F",
-    "volume": null,
-    "year": "2014"
-  },
-  {
     "arxiv": "1405.5229",
     "authors": [
       "Dawson, Rebekah I.",
@@ -8350,7 +8312,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14232,
+    "citations": 14235,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
