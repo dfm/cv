@@ -679,7 +679,7 @@
       "Feliz, Dax L.",
       "Pozuelos, Francisco J."
     ],
-    "citations": 13,
+    "citations": 14,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad3cd6",
     "page": 284,
@@ -700,7 +700,7 @@
       "Maguire, Cathal",
       "Ramkumar, Swaetha"
     ],
-    "citations": 11,
+    "citations": 12,
     "doctype": "article",
     "doi": "10.1051/0004-6361/202347613",
     "page": null,
@@ -769,7 +769,7 @@
       "Foreman-Mackey, Daniel",
       "Hattori, Soichiro"
     ],
-    "citations": 51,
+    "citations": 52,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ad28b9",
     "page": 159,
@@ -1280,7 +1280,7 @@
       "Aigrain, Suzanne",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 195,
+    "citations": 194,
     "doctype": "article",
     "doi": "10.1146/annurev-astro-052920-103508",
     "page": 329,
@@ -1744,7 +1744,7 @@
       "Wheatley, Peter J.",
       "Zhang, Xi"
     ],
-    "citations": 315,
+    "citations": 316,
     "doctype": "article",
     "doi": "10.1038/s41586-022-05591-3",
     "page": 664,
@@ -2439,7 +2439,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6734,
+    "citations": 6751,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -3312,7 +3312,7 @@
       "Vanderspek, R.",
       "Zapatero Osorio, M. R."
     ],
-    "citations": 152,
+    "citations": 151,
     "doctype": "article",
     "doi": "10.1093/mnras/stab2143",
     "page": 2154,
@@ -4750,7 +4750,7 @@
       "Zhang, Hui",
       "Zilberman, Perri"
     ],
-    "citations": 250,
+    "citations": 251,
     "doctype": "article",
     "doi": "10.1038/s41586-020-2400-z",
     "page": 497,
@@ -5192,7 +5192,7 @@
       "Mamajek, Eric E.",
       "Hillenbrand, Lynne A."
     ],
-    "citations": 174,
+    "citations": 175,
     "doctype": "article",
     "doi": "10.3847/2041-8213/ab4c99",
     "page": null,
@@ -5217,7 +5217,7 @@
       "Hogg, David W.",
       "Brewer, John"
     ],
-    "citations": 139,
+    "citations": 140,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ab3c53",
     "page": 173,
@@ -6010,7 +6010,7 @@
       "Snellen, Ignas",
       "Winn, Joshua N."
     ],
-    "citations": 261,
+    "citations": 260,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aaf22f",
     "page": 61,
@@ -6343,7 +6343,7 @@
       "Teague, Richard",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 159,
+    "citations": 160,
     "doctype": "article",
     "doi": "10.3847/2515-5172/aae265",
     "page": 173,
@@ -6500,7 +6500,7 @@
       "Hogg, David W.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 315,
+    "citations": 317,
     "doctype": "article",
     "doi": "10.3847/1538-4365/aab76e",
     "page": 11,
@@ -6587,7 +6587,7 @@
       "Ambikasaran, Sivaram",
       "Angus, Ruth"
     ],
-    "citations": 1015,
+    "citations": 1017,
     "doctype": "article",
     "doi": "10.3847/1538-3881/aa9332",
     "page": 220,
@@ -7010,7 +7010,7 @@
       "Foreman-Mackey, Daniel",
       "Rix, Hans-Walter"
     ],
-    "citations": 159,
+    "citations": 160,
     "doctype": "article",
     "doi": "10.3847/1538-4357/aa5e50",
     "page": 20,
@@ -7397,7 +7397,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2329,
+    "citations": 2330,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7485,7 +7485,7 @@
       "Brewer, Brendon J.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 25,
+    "citations": 26,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.1606.03757",
     "page": null,
@@ -7852,7 +7852,7 @@
       "Foreman-Mackey, Daniel",
       "McQuillan, Amy"
     ],
-    "citations": 203,
+    "citations": 204,
     "doctype": "article",
     "doi": "10.1093/mnras/stv423",
     "page": 1787,
@@ -8134,7 +8134,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 90,
+    "citations": 91,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
@@ -8312,7 +8312,7 @@
       "Lang, Dustin",
       "Goodman, Jonathan"
     ],
-    "citations": 14235,
+    "citations": 14252,
     "doctype": "article",
     "doi": "10.1086/670067",
     "page": 306,
