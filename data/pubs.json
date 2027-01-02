@@ -2658,7 +2658,7 @@
       "Zonca, Andrea",
       "Astropy Project Contributors"
     ],
-    "citations": 6746,
+    "citations": 6745,
     "doctype": "article",
     "doi": "10.3847/1538-4357/ac7c74",
     "page": 167,
@@ -4133,7 +4133,7 @@
       "Leung, Henry",
       "Scott, Spencer"
     ],
-    "citations": 28,
+    "citations": 53,
     "doctype": "software",
     "doi": "10.5281/zenodo.4737461",
     "page": null,
@@ -4459,7 +4459,7 @@
       "Leung, Henry",
       "Scott, Spencer"
     ],
-    "citations": 16,
+    "citations": 26,
     "doctype": "software",
     "doi": "10.5281/zenodo.4577191",
     "page": null,
@@ -5572,7 +5572,7 @@
       "Hogg, David W.",
       "Brewer, John"
     ],
-    "citations": 139,
+    "citations": 138,
     "doctype": "article",
     "doi": "10.3847/1538-3881/ab3c53",
     "page": 173,
@@ -7797,7 +7797,7 @@
     "authors": [
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 2329,
+    "citations": 2328,
     "doctype": "article",
     "doi": "10.21105/joss.00024",
     "page": 24,
@@ -7885,7 +7885,7 @@
       "Brewer, Brendon J.",
       "Foreman-Mackey, Daniel"
     ],
-    "citations": 25,
+    "citations": 26,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.1606.03757",
     "page": null,
@@ -8553,7 +8553,7 @@
       "Shporer, Avi",
       "Valenti, Jeff A."
     ],
-    "citations": 90,
+    "citations": 89,
     "doctype": "article",
     "doi": "10.1088/0004-637X/791/2/89",
     "page": 89,
